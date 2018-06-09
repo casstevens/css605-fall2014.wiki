@@ -4,7 +4,7 @@ Class 1 - August 27
 * Code documentation
 * Unit tests
 * package keyword
-* Procedural programming - Part 1
+* Procedural Programming - Part 1
   * Print statement
   * Primitive data types
   * Variables
